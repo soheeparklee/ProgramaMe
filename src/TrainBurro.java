@@ -60,7 +60,7 @@ public class TrainBurro {
                     result += count;
                 }
 
-                treeMap.put(cur, treeMap.getOrDefault(cur, 0)+1);
+                //treeMap.put(cur, treeMap.getOrDefault(cur, 0)+1);
             }
             System.out.println(result);
         }
